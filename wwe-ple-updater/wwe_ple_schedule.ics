@@ -5,14 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-UID:wwe-survivor-series-2026@wwe-ple-tracker
-SUMMARY:WWE Survivor Series: WarGames 2026
-DTSTART;TZID=America/New_York:20261128T200000
-DTEND;TZID=America/New_York:20261128T235900
-LOCATION:
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
 UID:wwe-wrestlepalooza-2026@wwe-ple-tracker
 SUMMARY:WWE Wrestlepalooza
 DTSTART;TZID=America/New_York:20261212T200000
@@ -25,7 +17,7 @@ UID:wwe-royalrumble-2027@wwe-ple-tracker
 SUMMARY:WWE Royal Rumble
 DTSTART;TZID=America/New_York:20270206T200000
 DTEND;TZID=America/New_York:20270207T000000
-LOCATION:State Farm Stadium The lights. The crowd. The Superstars. Royal Rumble is one of the most unpredictable nights in sports entertainment. With an Official Priority Pass Package from On Location, enjoy premium seating, exclusive hospitality, and VIP, Glendale, AZ
+LOCATION:State Farm Stadium HOLIDAY OFFER: Use code RUMBLE for 15% off Gold Packages This holiday season, give the gift of an unforgettable Royal Rumble, Glendale, AZ
 DESCRIPTION:Official WWE Event: WWE Royal Rumble.
 END:VEVENT
 END:VCALENDAR
