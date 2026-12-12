@@ -5,19 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-UID:wwe-survivor-series-2026@wwe-ple-tracker
-SUMMARY:WWE Survivor Series: WarGames 2026
-DTSTART;TZID=America/New_York:20261128T200000
-DTEND;TZID=America/New_York:20261128T235900
-LOCATION:
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
 UID:wwe-wrestlepalooza-2026@wwe-ple-tracker
 SUMMARY:WWE Wrestlepalooza
 DTSTART;TZID=America/New_York:20261212T200000
 DTEND;TZID=America/New_York:20261213T000000
-LOCATION:RAC Arena WWE Priority Pass Packages for Wrestlepalooza in Perth are now sold out! Explore additional WWE events or sign up to receive future updates on upcoming events. ‍, Perth, Australia
+LOCATION:RAC Arena Pre-Show VIP Hospitality Add-Ons Now Available Make the most of your WWE, Perth, Australia
 DESCRIPTION:Official WWE Event: WWE Wrestlepalooza.
 END:VEVENT
 BEGIN:VEVENT
@@ -27,5 +19,13 @@ DTSTART;TZID=America/New_York:20270206T200000
 DTEND;TZID=America/New_York:20270207T000000
 LOCATION:State Farm Stadium The lights. The crowd. The Superstars. Royal Rumble is one of the most unpredictable nights in sports entertainment. With an Official Priority Pass Package from On Location, enjoy premium seating, exclusive hospitality, and VIP, Glendale, AZ
 DESCRIPTION:Official WWE Event: WWE Royal Rumble.
+END:VEVENT
+BEGIN:VEVENT
+UID:wwe-elimination-chamber-2027@wwe-ple-tracker
+SUMMARY:WWE Elimination Chamber 2027 Tickets & Packages
+DTSTART;TZID=America/New_York:20270227T200000
+DTEND;TZID=America/New_York:20270228T000000
+LOCATION:Prudential Center The Chamber Awaits The road to WrestleMania runs through Newark. Be there for New Jersey’s first Elimination Chamber with an Official WWE Priority Pass from On Location, featuring premium seating, all-inclusive hospitality and WWE Superstar appearances. Explore Packages OFFICIAL PACKAGES Your Elimination Chamber, Newark, New Jersey
+DESCRIPTION:Official WWE Event: WWE Elimination Chamber 2027 Tickets & Packages.
 END:VEVENT
 END:VCALENDAR
